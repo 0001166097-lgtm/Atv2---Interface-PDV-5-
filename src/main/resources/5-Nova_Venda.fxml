@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.SplitMenuButton?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1506.0" prefWidth="1277.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <padding>
+      <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+   </padding>
+   <children>
+      <Pane layoutX="20.0" layoutY="118.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="896.0" prefWidth="1230.0" style="-fx-border-color: #D3D3D3; -fx-border-radius: 5;">
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+         <children>
+            <Text layoutX="277.0" layoutY="54.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-weight: 600; -fx-font-family: System; -fx-font-size: 25; -fx-font-style: value;" text="Minhas vendas" textAlignment="CENTER" wrappingWidth="295.0">
+               <font>
+                  <Font name="Candara Light" size="30.0" />
+               </font>
+            </Text>
+            <Pane layoutX="37.0" layoutY="176.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="528.0" prefWidth="726.0" style="-fx-border-color: #D3D3D3; -fx-border-radius: 5; -fx-background-color: #f8f8f8;">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <SplitMenuButton layoutX="18.0" layoutY="68.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="307.0" text="Todos os Produtos">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="Action 1" />
+                      <MenuItem mnemonicParsing="false" text="Action 2" />
+                    </items>
+                  </SplitMenuButton>
+                  <Text layoutX="24.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-weight: 600; -fx-font-family: System; -fx-font-size: 25; -fx-font-style: value;" text="Vendi:" wrappingWidth="295.0">
+                     <font>
+                        <Font name="Candara Light" size="30.0" />
+                     </font>
+                  </Text>
+                  <Line endX="-22.0" layoutX="125.0" layoutY="47.0" startX="-100.0" />
+                  <Pane layoutX="31.0" layoutY="132.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="364.0" prefWidth="626.0" style="-fx-border-color: #949494; -fx-border-radius: 5; -fx-background-color: white;">
+                     <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </padding>
+                     <children>
+                        <Text fill="#e1e1e1" layoutX="124.0" layoutY="180.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sem nenhuma venda*">
+                           <font>
+                              <Font size="37.0" />
+                           </font>
+                        </Text>
+                     </children>
+                  </Pane>
+               </children>
+            </Pane>
+            <Pane layoutX="791.0" layoutY="176.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="238.0" prefWidth="366.0" style="-fx-border-color: #D3D3D3; -fx-border-radius: 5; -fx-background-color: #f8f8f8;">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <Text layoutX="21.0" layoutY="48.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-weight: 600; -fx-font-family: System; -fx-font-size: 25; -fx-font-style: value;" text="Total de vendas feitas:" textAlignment="CENTER" wrappingWidth="295.0">
+                     <font>
+                        <Font name="Candara Light" size="30.0" />
+                     </font>
+                  </Text>
+                  <Text fill="#00c347" layoutX="36.0" layoutY="100.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-weight: 600; -fx-font-family: System; -fx-font-size: 25; -fx-font-style: value;" text="R$0,00" textAlignment="CENTER" wrappingWidth="295.0">
+                     <font>
+                        <Font name="Arial" size="30.0" />
+                     </font>
+                  </Text>
+                  <Line endX="-19.0" layoutX="242.0" layoutY="108.0" startX="-100.0" stroke="#00ab03" />
+                  <Pane layoutX="22.0" layoutY="152.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="61.0" prefWidth="321.0" style="-fx-border-color: #D3D3D3; -fx-border-radius: 5; -fx-background-color: #f8f8f8;">
+                     <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </padding>
+                     <children>
+                        <Text fill="#00c347" layoutX="90.0" layoutY="43.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-weight: 600; -fx-font-family: System; -fx-font-size: 25; -fx-font-style: value;" textAlignment="CENTER" wrappingWidth="295.0">
+                           <font>
+                              <Font name="Arial" size="30.0" />
+                           </font>
+                        </Text>
+                        <Text layoutX="-29.0" layoutY="42.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-weight: 600; -fx-font-family: System; -fx-font-size: 25; -fx-font-style: value;" text="Quantidade:" textAlignment="CENTER" wrappingWidth="295.0">
+                           <font>
+                              <Font name="Candara Light" size="30.0" />
+                           </font>
+                        </Text>
+                        <Text layoutX="105.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-weight: 600; -fx-font-family: System; -fx-font-size: 25; -fx-font-style: value;" text="0" textAlignment="CENTER" wrappingWidth="295.0">
+                           <font>
+                              <Font name="Candara Light" size="30.0" />
+                           </font>
+                        </Text>
+                        <Line endX="-48.0" layoutX="326.0" layoutY="50.0" startX="-100.0" />
+                     </children>
+                  </Pane>
+               </children>
+            </Pane>
+         </children>
+      </Pane>
+      <Text layoutX="446.0" layoutY="64.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-weight: 600; -fx-font-family: System; -fx-font-size: 25; -fx-font-style: value;" text="oBOTICÁRIO" textAlignment="CENTER" wrappingWidth="163.546875">
+         <font>
+            <Font name="Candara Light" size="26.0" />
+         </font>
+      </Text>
+      <Text fill="#908b8b" layoutX="196.0" layoutY="1045.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Política de privacidade    Relacionamento com o cliente" textAlignment="CENTER" wrappingWidth="365.82421875">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+   </children>
+</Pane>
